@@ -12,10 +12,10 @@ Estrutura dos arquivos
 > > > home
 > > > > homepages
 > > > > > footer
-> > > > > >header
+> > > > > header
 
 > assets
-> >  images
+> > images
 
 
 
