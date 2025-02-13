@@ -12,6 +12,7 @@ Estrutura dos arquivos
 > > > home
 > > > > homepages
 > > > > > footer
+
 > > > > > header
 
 > assets
