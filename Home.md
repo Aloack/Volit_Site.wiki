@@ -4,17 +4,17 @@
 
 ***
 
-<p>Estrutura de Arquivos</p>
-<html>
-<body>
-<!--StartFragment-->
-<font color=\"red\">Texto com cor vermelha</font>
---
+Estrutura dos arquivos
 
+> APP
+> > pages
+> > > content
+> > > home
+> > > > homepages
+> > > > > footer
+> > > > > >header
+> > assets
 
-<br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
 
 
 
