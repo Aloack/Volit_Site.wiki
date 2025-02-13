@@ -4,28 +4,19 @@
 
 ***
 
-<p style="color: red">Estrutura de Arquivos</p>
+<p>Estrutura de Arquivos</p>
+<html>
+<body>
+<!--StartFragment-->
+<font color=\"red\">Texto com cor vermelha</font>
+--
+
+
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
 
 
 
 
 
-
-<article>
-  <div>
-    The scoped attribute allows for you to include style elements mid-document.
-    Inside rules only apply to the parent element.
-  </div>
-  <p>
-    This text should be black. If it is red your browser does not support the
-    scoped attribute.
-  </p>
-  <section>
-    <style scoped>
-      p {
-        color: red;
-      }
-    </style>
-    <p>This should be red.</p>
-  </section>
-</article>
