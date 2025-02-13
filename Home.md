@@ -14,6 +14,7 @@ Estrutura dos arquivos
 > > > > > footer
 > > > > > >header
 > > assets
+> > > images
 
 
 
