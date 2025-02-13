@@ -1,1 +1,4 @@
-<h2> AplicacaoWeb (Front) </h2>
+
+***
+
+By: Gustavo Ribeiro, Gabriel Fernando, Gabriel Fontes.
