@@ -5,3 +5,14 @@
 ***
 
 <p style="color: red">Estrutura de Arquivos</p>
+
+
+
+
+
+
+ <style scoped>
+      p {
+        color: red;
+      }
+    </style>
